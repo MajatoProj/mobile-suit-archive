@@ -18,12 +18,14 @@
   },
   "source": "bandai",
   "custom": false,
-  "build_status": "backlog",
+  "build_status": "assembly",
   "grade": "HGUC",
   "grade_family": "HG",
   "scale": "1/144",
   "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-UNICORN-DM-HGUC.png",
   "specs": {
-    "Release date": "2009-11-19"
-  }
+    "Release date": "2009-11-19",
+    "Paint": "Panel Line"
+  },
+  "notes": "Red panel lining."
 }

@@ -172,11 +172,8 @@ function renderSuitData(item) {
   }
 
   const extraNotes = data?.extraNotes || item.description || "";
-  if (extraNotes && !isOnlyStructuredDescription(item.description, data)) {
-    description.textContent = extraNotes;
-  } else {
-    description.textContent = "";
-  }
+  const shownDescription = extraNotes && !isOnlyStructuredDescription(item.description, data) ? extraNotes : "";
+  description.textContent = [shownDescription, String(item.notes || "").trim()].filter(Boolean).join(" ");
 
   description.hidden = !description.textContent.trim();
 }
