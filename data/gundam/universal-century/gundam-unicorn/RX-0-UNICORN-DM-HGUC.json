@@ -10,7 +10,6 @@
   "timeline_lane": "main",
   "timeline_label": "U.C. 0096",
   "family": "Unicorn Family",
-  "design_origins": [],
   "mobile_suit_data": {
     "pilot": "Banagher Links",
     "height": "21.7 m (Destroy Mode)",
@@ -18,14 +17,18 @@
   },
   "source": "bandai",
   "custom": false,
-  "build_status": "assembly",
+  "build_status": "completed",
   "grade": "HGUC",
   "grade_family": "HG",
   "scale": "1/144",
   "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-UNICORN-DM-HGUC.png",
   "specs": {
     "Release date": "2009-11-19",
-    "Paint": "Panel Line"
+    "Paint": "Panel Line",
+    "Decals": "Applied",
+    "Top coat": "Gloss",
+    "Build date": "2026-12-06"
   },
-  "notes": "Red panel lining."
+  "notes": "Fully built with decals applied. Panel lined with red acrylic paint, done before switching to proper coloured panel-line markers.",
+  "family_order": 1
 }

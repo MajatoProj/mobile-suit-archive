@@ -1,0 +1,25 @@
+{
+  "category": "gundam",
+  "id": "FX-550-RG",
+  "designation": "FX-550",
+  "name": "Skygrasper (Launcher/Sword Pack)",
+  "summary": "Cosmic Era / Mobile Suit Gundam SEED",
+  "continuity": "Cosmic Era",
+  "series": "Mobile Suit Gundam SEED",
+  "timeline_position": 1,
+  "timeline_lane": "main",
+  "timeline_label": "C.E. 71",
+  "family": "Skygrasper Family",
+  "source": "bandai",
+  "custom": false,
+  "build_status": "backlog",
+  "grade": "RG",
+  "grade_family": "RG",
+  "scale": "1/144",
+  "mobile_suit_data": {
+    "pilot": "Mu La Flaga"
+  },
+  "specs": {
+    "Release date": "2012-02-29"
+  }
+}

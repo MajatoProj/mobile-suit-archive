@@ -1,0 +1,31 @@
+{
+  "category": "gundam",
+  "id": "XXXG-01D2-HG",
+  "designation": "XXXG-01D2",
+  "name": "Gundam Deathscythe Hell (EW)",
+  "summary": "After Colony / Mobile Suit Gundam Wing: Endless Waltz",
+  "continuity": "After Colony",
+  "series": "Mobile Suit Gundam Wing: Endless Waltz",
+  "timeline_position": 1,
+  "timeline_lane": "main",
+  "timeline_label": "A.C. 196",
+  "family": "Deathscythe Family",
+  "source": "3rd-party",
+  "purchase_source": "AliExpress",
+  "custom": false,
+  "build_status": "faulted",
+  "grade": "HG",
+  "grade_family": "HG",
+  "scale": "1/144",
+  "description": "Third-party HG 1/144 Gundam Deathscythe Hell, Endless Waltz version (bat-wing Active Cloak), bought on AliExpress, sold as \"D-Hell Customizable Deathscythe XXXG-01D2 HG\". The closest Bandai 1/144 kit is the HGFA EW-05 Gundam Deathscythe Hell Custom (May 1998); the maker is not named in the listing.",
+  "mobile_suit_data": {
+    "pilot": "Duo Maxwell",
+    "height": "16.3 m",
+    "weight": "7.4 t"
+  },
+  "specs": {
+    "Purchase source": "AliExpress"
+  },
+  "notes": "Assembled, but a very poor-quality bootleg. Will probably be used for parts.",
+  "image": "assets/images/gundam/after-colony/endless-waltz/XXXG-01D2-HG.png"
+}

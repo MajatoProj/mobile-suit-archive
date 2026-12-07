@@ -1,0 +1,28 @@
+{
+  "category": "gundam",
+  "id": "EES-001-HG",
+  "designation": "EES-001",
+  "name": "Gundam Zirius",
+  "summary": "Constant Calendar / Mobile Suit Gundam Eight",
+  "continuity": "Constant Calendar",
+  "series": "Mobile Suit Gundam Eight",
+  "timeline_position": 1,
+  "timeline_lane": "main",
+  "family": "Zirius Family",
+  "source": "3rd-party",
+  "purchase_source": "AliExpress",
+  "custom": false,
+  "build_status": "backlog",
+  "grade": "HG",
+  "grade_family": "HG",
+  "scale": "1/144",
+  "description": "Third-party HG 1/144 Gundam Zirius from the manga Mobile Suit Gundam Eight, bought on AliExpress (FigureEmpire Store). It copies the Bandai HGGE Gundam Zirius, a Premium Bandai exclusive released in July 2025.",
+  "mobile_suit_data": {
+    "pilot": "Naomi Subaru",
+    "height": "18 m",
+    "weight": "38.8 t"
+  },
+  "specs": {
+    "Purchase source": "AliExpress"
+  }
+}

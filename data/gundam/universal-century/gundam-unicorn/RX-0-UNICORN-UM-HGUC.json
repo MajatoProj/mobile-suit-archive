@@ -1,0 +1,28 @@
+{
+  "category": "gundam",
+  "summary": "Universal Century / Mobile Suit Gundam Unicorn",
+  "continuity": "Universal Century",
+  "series": "Mobile Suit Gundam Unicorn",
+  "timeline_position": 3,
+  "timeline_lane": "main",
+  "timeline_label": "U.C. 0096",
+  "family": "Unicorn Family",
+  "source": "bandai",
+  "custom": false,
+  "grade": "HGUC",
+  "grade_family": "HG",
+  "scale": "1/144",
+  "id": "RX-0-UNICORN-UM-HGUC",
+  "designation": "RX-0",
+  "name": "Unicorn Gundam (Unicorn Mode)",
+  "family_order": 1,
+  "build_status": "backlog",
+  "mobile_suit_data": {
+    "pilot": "Banagher Links",
+    "height": "19.7 m (Unicorn Mode)",
+    "weight": "23.7 t empty / 42.7 t max"
+  },
+  "specs": {
+    "Release date": "2009-11-21"
+  }
+}

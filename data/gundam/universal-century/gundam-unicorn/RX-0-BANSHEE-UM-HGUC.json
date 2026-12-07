@@ -1,0 +1,28 @@
+{
+  "category": "gundam",
+  "summary": "Universal Century / Mobile Suit Gundam Unicorn",
+  "continuity": "Universal Century",
+  "series": "Mobile Suit Gundam Unicorn",
+  "timeline_position": 3,
+  "timeline_lane": "main",
+  "timeline_label": "U.C. 0096",
+  "family": "Unicorn Family",
+  "source": "bandai",
+  "custom": false,
+  "grade": "HGUC",
+  "grade_family": "HG",
+  "scale": "1/144",
+  "id": "RX-0-BANSHEE-UM-HGUC",
+  "designation": "RX-0",
+  "name": "Unicorn Gundam 02 Banshee (Unicorn Mode)",
+  "family_order": 2,
+  "build_status": "backlog",
+  "mobile_suit_data": {
+    "pilot": "Marida Cruz / Riddhe Marcenas",
+    "height": "19.7 m (Unicorn Mode)",
+    "weight": "24.0 t empty / 46.7 t max"
+  },
+  "specs": {
+    "Release date": "2012-01-08"
+  }
+}

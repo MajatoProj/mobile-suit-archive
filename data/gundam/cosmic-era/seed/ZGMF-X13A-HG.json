@@ -1,0 +1,29 @@
+{
+  "category": "gundam",
+  "id": "ZGMF-X13A-HG",
+  "designation": "ZGMF-X13A",
+  "name": "Providence Gundam",
+  "summary": "Cosmic Era / Mobile Suit Gundam SEED",
+  "continuity": "Cosmic Era",
+  "series": "Mobile Suit Gundam SEED",
+  "timeline_position": 1,
+  "timeline_lane": "main",
+  "timeline_label": "C.E. 71",
+  "family": "Providence Family",
+  "source": "3rd-party",
+  "purchase_source": "AliExpress",
+  "custom": false,
+  "build_status": "backlog",
+  "grade": "HG",
+  "grade_family": "HG",
+  "scale": "1/144",
+  "description": "Third-party (bootleg) HG 1/144 Providence Gundam bought on AliExpress. Bandai's own HG Gundam SEED Providence Gundam came out in March 2004.",
+  "mobile_suit_data": {
+    "pilot": "Rau Le Creuset",
+    "height": "18.16 m",
+    "weight": "90.68 t"
+  },
+  "specs": {
+    "Purchase source": "AliExpress"
+  }
+}

@@ -28,6 +28,9 @@ KNOWN_GUNDAM_SERIES = {
     "Gundam Build Fighters": "build-fighters",
     "Gundam Build Divers": "build-divers",
     "Mobile Suit Gundam: The Witch from Mercury": "witch-from-mercury",
+    "Mobile Suit Gundam Wing": "gundam-wing",
+    "Mobile Suit Gundam Wing: Endless Waltz": "endless-waltz",
+    "Mobile Suit Gundam Eight": "gundam-eight",
 }
 
 KNOWN_GUNDAM_CONTINUITIES = {
