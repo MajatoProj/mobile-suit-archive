@@ -25,5 +25,12 @@
   "specs": {
     "Release date": "2012-01-08"
   },
-  "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.png"
+  "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.png",
+  "design_origins": [
+    {
+      "id": "RX-0-UNICORN-UM-HGUC",
+      "designation": "RX-0",
+      "name": "Unicorn Gundam (Unicorn Mode)"
+    }
+  ]
 }

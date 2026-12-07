@@ -478,7 +478,7 @@
       "family": "AGE-2 Family",
       "source": "bandai",
       "custom": false,
-      "build_status": "completed",
+      "build_status": "assembly",
       "grade": "HGBD",
       "grade_family": "HG",
       "scale": "1/144",
@@ -661,7 +661,14 @@
       "build_status": "backlog",
       "file": "universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.json",
       "release_date": "2012-01-08",
-      "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.png"
+      "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.png",
+      "design_origins": [
+        {
+          "id": "RX-0-UNICORN-UM-HGUC",
+          "designation": "RX-0",
+          "name": "Unicorn Gundam (Unicorn Mode)"
+        }
+      ]
     },
     {
       "category": "gundam",
