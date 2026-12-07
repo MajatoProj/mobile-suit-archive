@@ -637,7 +637,8 @@
       "family_order": 1,
       "build_status": "backlog",
       "file": "universal-century/gundam-unicorn/RX-0-UNICORN-UM-HGUC.json",
-      "release_date": "2009-11-21"
+      "release_date": "2009-11-21",
+      "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-UNICORN-UM-HGUC.png"
     },
     {
       "category": "gundam",
@@ -659,7 +660,8 @@
       "family_order": 2,
       "build_status": "backlog",
       "file": "universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.json",
-      "release_date": "2012-01-08"
+      "release_date": "2012-01-08",
+      "image": "assets/images/gundam/universal-century/gundam-unicorn/RX-0-BANSHEE-UM-HGUC.png"
     },
     {
       "category": "gundam",
@@ -898,7 +900,8 @@
       "grade_family": "RG",
       "scale": "1/144",
       "file": "cosmic-era/seed/FX-550-RG.json",
-      "release_date": "2012-02-29"
+      "release_date": "2012-02-29",
+      "image": "assets/images/gundam/cosmic-era/seed/FX-550-RG.png"
     },
     {
       "category": "gundam",
@@ -919,7 +922,8 @@
       "grade_family": "HG",
       "scale": "1/144",
       "file": "anno-domini/00-second-season/CB-0000G-C-HG00.json",
-      "release_date": "2009-08-19"
+      "release_date": "2009-08-19",
+      "image": "assets/images/gundam/anno-domini/00-second-season/CB-0000G-C-HG00.png"
     },
     {
       "category": "gundam",
@@ -961,7 +965,8 @@
       "grade": "HG",
       "grade_family": "HG",
       "scale": "1/144",
-      "file": "constant-calendar/gundam-eight/EES-001-HG.json"
+      "file": "constant-calendar/gundam-eight/EES-001-HG.json",
+      "image": "assets/images/gundam/constant-calendar/gundam-eight/EES-001-HG.png"
     },
     {
       "category": "gundam",
@@ -982,7 +987,8 @@
       "grade": "HG",
       "grade_family": "HG",
       "scale": "1/144",
-      "file": "cosmic-era/seed/ZGMF-X13A-HG.json"
+      "file": "cosmic-era/seed/ZGMF-X13A-HG.json",
+      "image": "assets/images/gundam/cosmic-era/seed/ZGMF-X13A-HG.png"
     }
   ]
 }
